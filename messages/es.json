@@ -314,5 +314,113 @@
             "description": "Tanto si necesitas una nueva página web como si quieres mejorar una existente o tienes una idea concreta, hablemos sobre cómo hacerla realidad.",
             "button": "Hablemos de tu proyecto"
         }
+    },
+
+    "cybersecurityPage": {
+        "metaTitle": "Servicios de Ciberseguridad | PatchRoot",
+        "metaDescription": "Pruebas de penetración, evaluaciones de vulnerabilidades, auditorías de seguridad de aplicaciones web y asesoramiento en ciberseguridad para empresas.",
+        "eyebrow": "CIBERSEGURIDAD",
+        "heading": "Identifica vulnerabilidades. Refuerza tu seguridad.",
+        "intro": "Ayudamos a las empresas a identificar debilidades de seguridad, evaluar riesgos y mejorar su nivel de protección. Desde pruebas de penetración y evaluaciones de vulnerabilidades hasta el fortalecimiento de la seguridad y el apoyo en cumplimiento normativo, nuestro enfoque se centra en mejoras prácticas adaptadas a cada organización.",
+        "services": {
+            "eyebrow": "QUÉ HACEMOS",
+            "heading": "Servicios de ciberseguridad",
+            "intro": "Servicios de seguridad prácticos diseñados para ayudar a tu organización a identificar debilidades, gestionar riesgos y proteger sus activos digitales.",
+            "penetrationTesting": {
+                "title": "Pruebas de Penetración",
+                "description": "Simulación de ataques reales para identificar y validar vulnerabilidades de seguridad antes de que puedan ser explotadas.",
+                "items": [
+                    "Pruebas de seguridad controladas",
+                    "Identificación de vulnerabilidades explotables"
+                ]
+            },
+            "vulnerabilityAssessments": {
+                "title": "Evaluaciones de Vulnerabilidades",
+                "description": "Identificación, análisis y priorización de debilidades de seguridad en tus sistemas e infraestructura.",
+                "items": [
+                    "Análisis de vulnerabilidades con Nessus",
+                    "Resultados y recomendaciones basados en el riesgo"
+                ]
+            },
+            "webApplicationAudits": {
+                "title": "Auditorías de Seguridad de Aplicaciones Web",
+                "description": "Evaluación de aplicaciones web para detectar problemas de seguridad, configuraciones incorrectas y vulnerabilidades.",
+                "items": [
+                    "Pruebas con OWASP ZAP y Burp Suite",
+                    "Evaluación basada en OWASP Top 10"
+                ]
+            },
+            "securityHardening": {
+                "title": "Refuerzo de la Seguridad",
+                "description": "Mejora de las configuraciones de sistemas y aplicaciones para reducir la exposición innecesaria y reforzar la seguridad.",
+                "items": [
+                    "Revisiones de configuración y seguridad",
+                    "Recomendaciones prácticas de seguridad"
+                ]
+            },
+            "riskManagement": {
+                "title": "Gestión de Riesgos y Vulnerabilidades",
+                "description": "Ayudamos a las organizaciones a identificar, evaluar y priorizar los riesgos de ciberseguridad para facilitar la toma de decisiones informadas.",
+                "items": [
+                    "Identificación y evaluación de riesgos",
+                    "Orientación basada en el NIST Cybersecurity Framework"
+                ]
+            },
+            "complianceSupport": {
+                "title": "Apoyo en Cumplimiento Normativo y Protección de Datos",
+                "description": "Ayudamos a las organizaciones a comprender los requisitos de seguridad de la información y mejorar sus prácticas de protección de datos.",
+                "items": [
+                    "Orientación sobre el marco ISO 27001",
+                    "Apoyo en seguridad de la información y protección de datos"
+                ]
+            }
+        },
+        "approach": {
+            "eyebrow": "CÓMO TRABAJAMOS",
+            "heading": "Un enfoque práctico de la ciberseguridad",
+            "intro": "Una ciberseguridad eficaz comienza por comprender tu entorno, identificar debilidades y tomar medidas informadas para reducir los riesgos.",
+            "step1": {
+                "title": "Comprender el Entorno",
+                "description": "Comenzamos por conocer tus sistemas, aplicaciones, infraestructura y requisitos de seguridad."
+            },
+            "step2": {
+                "title": "Identificar Debilidades",
+                "description": "Utilizamos métodos de prueba y evaluación adecuados para identificar vulnerabilidades y posibles riesgos de seguridad."
+            },
+            "step3": {
+                "title": "Priorizar los Riesgos",
+                "description": "Evaluamos los resultados según su posible impacto y ayudamos a determinar qué problemas requieren atención prioritaria."
+            },
+            "step4": {
+                "title": "Recomendar Mejoras",
+                "description": "Ofrecemos recomendaciones prácticas para reforzar la seguridad y favorecer la mejora continua."
+            }
+        },
+        "technology": {
+            "eyebrow": "HERRAMIENTAS Y MARCOS DE REFERENCIA",
+            "heading": "Las herramientas adecuadas para reforzar la seguridad",
+            "intro": "Utilizamos herramientas de seguridad consolidadas y marcos de referencia reconocidos en el sector para respaldar las evaluaciones de vulnerabilidades, las pruebas de aplicaciones web y la gestión de riesgos.",
+            "vulnerability": {
+                "title": "Evaluación de Vulnerabilidades",
+                "description": "Herramientas para identificar y evaluar debilidades de seguridad en sistemas e infraestructuras.",
+                "items": ["Nessus"]
+            },
+            "webSecurity": {
+                "title": "Seguridad de Aplicaciones Web",
+                "description": "Herramientas y referencias para probar aplicaciones web e identificar problemas de seguridad habituales.",
+                "items": ["OWASP ZAP", "Burp Suite", "OWASP Top 10"]
+            },
+            "riskManagement": {
+                "title": "Gestión de Riesgos y Seguridad de la Información",
+                "description": "Marcos de referencia reconocidos que ofrecen orientación para gestionar los riesgos de ciberseguridad y la seguridad de la información.",
+                "items": ["NIST Cybersecurity Framework", "ISO 27001"]
+            }
+        },
+        "cta": {
+            "eyebrow": "PROTEJAMOS TU NEGOCIO",
+            "heading": "¿Preparado para reforzar tu seguridad?",
+            "description": "Tanto si necesitas una evaluación de seguridad, quieres identificar vulnerabilidades o buscas mejorar las prácticas de seguridad de tu organización, hablemos sobre cómo podemos ayudarte.",
+            "button": "Consulta tus Necesidades de Seguridad"
+        }
     }
 }

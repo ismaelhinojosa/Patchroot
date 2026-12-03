@@ -112,7 +112,7 @@ export default async function webDevelopmentPage({
                 <div className="mx-auto max-w-7xl px-6">
 
                     {/* Section Header */}
-                    <div className="mx-auto mb-16 max-w-2xl text-center">
+                    <div className="mb-14 max-w-2xl">
                         <p className="text-sm font-medium tracking-widest text-[#E6007E]">
                             {t("process.eyebrow")}
                         </p>
@@ -154,7 +154,7 @@ export default async function webDevelopmentPage({
                         <div className="mx-auto max-w-7xl px-6">
 
                             {/* Section Header */}
-                            <div className="mx-auto mb-16 max-w-2xl text-center">
+                            <div className="mb-14 max-w-2xl">
                                 <p className="text-sm font-medium tracking-widest text-[#E6007E]">
                                     {t("technology.eyebrow")}
                                 </p>
