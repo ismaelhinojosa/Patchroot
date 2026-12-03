@@ -35,25 +35,25 @@ export default function Footer() {
           <ul className="space-y-3 text-[#B3B3B3]">
 
             <li>
-              <Link href="/services">
+              <Link href="/services/cybersecurity">
                 {t("service1")}
               </Link>
             </li>
 
             <li>
-              <Link href="/services">
+              <Link href="/services/web-development">
                 {t("service2")}
               </Link>
             </li>
 
             <li>
-              <Link href="/services">
+              <Link href="/services/cybersecurity">
                 {t("service3")}
               </Link>
             </li>
 
             <li>
-              <Link href="/services">
+              <Link href="/services/cybersecurity">
                 {t("service4")}
               </Link>
             </li>
