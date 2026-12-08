@@ -2,6 +2,7 @@
 
 import { ArrowRight, ShieldCheck } from "lucide-react";
 import { useTranslations } from "next-intl";
+import Link from "next/link";
 
 export default function Hero() {
   const t = useTranslations("Hero");
@@ -47,19 +48,21 @@ export default function Hero() {
 
             <div className="mt-10 flex flex-wrap gap-4">
 
-              <button className="flex items-center gap-2 rounded-xl bg-[#E6007E] px-7 py-4 font-semibold transition hover:bg-[#FF2E93]">
-
+              <Link 
+                href="/services"
+                className="flex items-center gap-2 rounded-xl bg-[#E6007E] px-7 py-4 font-semibold transition hover:bg-[#FF2E93]"
+              >
                 {t("start")}
-
                 <ArrowRight size={18} />
 
-              </button>
+              </Link>
 
-              <button className="rounded-xl border border-[#2C2C2C] px-7 py-4 transition hover:border-[#E6007E] hover:bg-[#141414]">
-
+              <Link
+                href="/contact"
+                className="rounded-xl border border-[#2C2C2C] px-7 py-4 transition hover:border-[#E6007E] hover:bg-[#141414]"
+              >
                 {t("contact")}
-
-              </button>
+              </Link>
 
             </div>
 
@@ -69,21 +72,33 @@ export default function Hero() {
 
           <div className="hidden items-center justify-center lg:flex">
 
-            <div className="relative">
+            <div className="relative flex aspect-square h-[460px] w-[460px] min-w-[460px] shrink-0 items-center justify-center">
 
-              <div className="h-[420px] w-[420px] rounded-full border border-[#2C2C2C]" />
+              <div className="radar-sweep absolute inset-0 rounded-full" />
 
-              <div className="absolute inset-10 rounded-full border border-[#E6007E]/40" />
+              <div className="radar-point radar-point-1" />
 
-              <div className="absolute inset-24 rounded-full border border-[#FF2E93]/50" />
+              <div className="radar-point radar-point-2" />
 
-              <div className="absolute inset-0 flex items-center justify-center">
+              <div className="radar-point radar-point-3" />
+
+              <div className="radar-point radar-point-4" />
+
+              <div className="radar-point radar-point-5" />
+
+              <div className="absolute inset-0 rounded-full border border-white/10" />
+
+              <div className="absolute inset-10 rounded-full border border-[#E6007E]/20" />
+
+              <div className="absolute inset-24 rounded-full border border-[#FF2E93]/30" />
+
+              <div className="relative z-10 flex h-24 w-24 items-center justify-center">
 
                 <ShieldCheck
                   size={90}
-                  className="text-[#E6007E]"
+                  strokeWidth={2.5}
+                  className="text-[#E6007E] drop-shadow-[0_0_12px_rgba(230,0,126,0.5)]"
                 />
-
               </div>
 
             </div>

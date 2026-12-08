@@ -169,3 +169,119 @@
     @apply font-sans;
   }
 }
+
+/* PatchRoot Radar Animation */
+
+.radar-sweep {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  pointer-events: none;
+
+  background: conic-gradient(
+    rgba(230, 0, 126, 0.35) 0deg,
+    rgba(230, 0, 126, 0.18) 35deg,
+    rgba(230, 0, 126, 0.05) 75deg,
+    transparent 90deg,
+    transparent 360deg
+  );
+
+  transform-origin: 50% 50%;
+  animation: patchroot-radar-spin 4s linear infinite;
+  will-change: transform;
+}
+
+.radar-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 359deg,
+    #E6007E 360deg,
+  );
+
+  filter: drop-shadow(0 0 8px #E6007E);
+}
+
+@keyframes patchroot-radar-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Radar Detection Points*/
+
+.radar-point {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #E6007E;
+  opacity: 0.2;
+  box-shadow: 0 0 4px rgba(230, 0, 126, 0.3);
+  z-index: 5;
+
+  animation: radar-point-pulse 4s linear infinite;
+}
+
+/*Individual point positions*/
+
+.radar-point-1 {
+  top: 18%;
+  left: 52%;
+  animation-delay: 0s;
+}
+
+.radar-point-2 {
+  top: 34%;
+  left: 20%;
+  animation-delay: 0.8s;
+}
+
+.radar-point-3 {
+  top: 25%;
+  left: 30%;
+  animation-delay: 1.6s;
+}
+
+.radar-point-4 {
+  top: 35%;
+  left: 17%;
+  animation-delay: 2.4s;
+}
+
+.radar-point-5 {
+  top: 22%;
+  left: 27%;
+  animation-delay: 3.2s;
+}
+
+@keyframes radar-point-pulse {
+  0%, 5% {
+    opacity: 0.2;
+    transform: scale(0.8);
+    box-shadow: 0 0 4px rgba(230, 0, 126, 0.3);
+  }
+
+  12%, 20% {
+    opacity: 1;
+    transform: scale(1.7);
+    box-shadow:
+      0 0 6px #E6007E,
+      0 0 16px rgba(230, 0, 126, 0.8);
+  }
+
+  30%, 100%{
+    opacity: 0.2;
+    transform: scale(0.8);
+    box-shadow: 0 0 4px rgba(230, 0, 126, 0.3);
+  }
+}
+
