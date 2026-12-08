@@ -204,12 +204,66 @@
     "privacy": {
         "onThisPage": "Nesta página"
     },
+    
     "servicesPage": {
-        "metaTitle": "Serviços | PatchRoot",
-        "metaDescription": "Conheça os serviços de desenvolvimento web e cibersegurança da PatchRoot.",
         "eyebrow": "O QUE FAZEMOS",
-        "heading": "Desenvolva com confiança. Proteja desde o início.",
-        "intro": "Oferecemos serviços de desenvolvimento web e cibersegurança para ajudar empresas a criar, melhorar e proteger sua presença digital."
+        "heading": "Tecnologia com propósito. Segurança desde o início.",
+        "intro": "Combinamos desenvolvimento web e cibersegurança para ajudar empresas a construir, aprimorar e proteger sua presença digital. De websites personalizados a avaliações de segurança, oferecemos soluções práticas desenvolvidas de acordo com as suas necessidades.",
+        "exploreServices": "Conheça Nossos Serviços",
+        "services": {
+            "eyebrow": "O QUE OFERECEMOS",
+            "heading": "Duas áreas de especialização. Uma abordagem integrada.",
+            "intro": "Conheça nossos serviços e descubra como podemos ajudar sua empresa a construir e proteger sua presença digital.",
+            "webDevelopment": {
+                "number": "01",
+                "category": "DESENVOLVIMENTO",
+                "title": "Desenvolvimento Web",
+                "description": "Projetamos e desenvolvemos websites modernos e responsivos, adaptados aos objetivos do seu negócio, combinando design cuidadoso, tecnologia confiável e desenvolvimento com foco em segurança.",
+                "features": [
+                    "Desenvolvimento de Websites Personalizados",
+                    "Design Web Responsivo",
+                    "Soluções de E-commerce",
+                    "Manutenção de Websites"
+                ],
+                "link": "Conheça o Desenvolvimento Web"
+            },
+            "cybersecurity": {
+                "number": "02",
+                "category": "SEGURANÇA",
+                "title": "Cibersegurança",
+                "description": "Ajudamos empresas a identificar vulnerabilidades, avaliar riscos de segurança e fortalecer seus ambientes digitais por meio de serviços práticos de cibersegurança.",
+                "features": [
+                    "Testes de Penetração",
+                    "Avaliações de Vulnerabilidades",
+                    "Auditorias de Segurança de Aplicações Web",
+                    "Fortalecimento da Segurança"
+                ],
+                "link": "Conheça os Serviços de Cibersegurança"
+            }
+        },
+        "approach": {
+            "eyebrow": "NOSSA ABORDAGEM",
+            "heading": "Desenvolvimento e segurança trabalhando juntos.",
+            "intro": "Acreditamos que as soluções digitais devem ser projetadas considerando tanto a funcionalidade quanto a segurança. Ao integrar desenvolvimento e cibersegurança, ajudamos empresas a tomar decisões tecnológicas mais conscientes desde o início.",
+            "development": {
+                "title": "Desenvolvimento com Propósito",
+                "description": "Criamos soluções alinhadas às necessidades, aos objetivos e aos usuários do seu negócio, com foco em funcionalidade, usabilidade e valor a longo prazo."
+            },
+            "security": {
+                "title": "Segurança em Cada Decisão",
+                "description": "Consideramos a segurança ao longo do desenvolvimento e nas decisões técnicas, ajudando a reduzir riscos evitáveis desde o início."
+            },
+            "practical": {
+                "title": "Soluções Práticas",
+                "description": "Oferecemos recomendações claras e melhorias direcionadas para atender a necessidades reais de negócios e requisitos técnicos."
+            }
+        },
+        "cta": {
+            "eyebrow": "VAMOS TRABALHAR JUNTOS",
+            "heading": "Tem um projeto ou desafio de segurança em mente?",
+            "description": "Seja para criar um novo website, aprimorar uma solução existente ou avaliar a segurança digital da sua empresa, vamos conversar sobre como a PatchRoot pode ajudar.",
+            "button": "Entre em Contato"
+        }
     },
 
     "webDevelopmentPage": {
