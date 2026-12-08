@@ -4,6 +4,7 @@ import { Metadata } from "next";
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 
 import OrganizationSchema from "@/components/seo/OrganizationSchema";
 import ProfessionalServiceSchema from "@/components/seo/ProfessionalServiceSchema";
@@ -138,6 +139,7 @@ export default async function LocaleLayout({
             </main>
 
             <Footer/>
+            <FloatingWhatsApp />
         </NextIntlClientProvider>
     );
 }

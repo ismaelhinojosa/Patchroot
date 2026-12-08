@@ -205,12 +205,67 @@
         "onThisPage": "On this page"
     },
     "servicesPage": {
-        "metaTitle": "Services | PatchRoot",
-        "metaDescription": "Explore PatchRoot's web development and cybersecurity services.",
         "eyebrow": "WHAT WE DO",
-        "heading": "Build with confidence. Secure by design.",
-        "intro": "We offer web development and cybersecurity services to help business build, improve, and protect their digital presence."
+        "heading": "Technology built with purpose. Security built in.",
+        "intro": "We combine web development and cybersecurity to help businesses build, improve, and protect their digital presence. From custom websites to security assessments, we deliver practical solutions designed around your needs.",
+        "exploreServices": "Explore Our Services",
+        "services": {
+            "eyebrow": "WHAT WE OFFER",
+            "heading": "Two areas of expertise. One integrated approach.",
+            "intro": "Explore our services and discover how we can help your business build and protect its digital presence.",
+            "webDevelopment": {
+                "number": "01",
+                "category": "DEVELOPMENT",
+                "title": "Web Development",
+                "description": "We design and develop modern, responsive websites tailored to your business goals, combining thoughtful design, reliable technology, and security-conscious development.",
+                "features": [
+                    "Custom Website Development",
+                    "Responsive Web Design",
+                    "E-commerce Solutions",
+                    "Website Maintenance"
+                ],
+                "link": "Explore Web Development"
+            },
+            "cybersecurity": {
+                "number": "02",
+                "category": "SECURITY",
+                "title": "Cybersecurity",
+                "description": "We help businesses identify vulnerabilities, assess security risks, and strengthen their digital environments through practical cybersecurity services.",
+                "features": [
+                    "Penetration Testing",
+                    "Vulnerability Assessments",
+                    "Web Application Security Audits",
+                    "Security Hardening"
+                ],
+                "link": "Explore Cybersecurity"
+            }
+        },
+
+        "approach": {
+            "eyebrow": "OUR APPROACH",
+            "heading": "Development and security, working together.",
+            "intro": "We believe digital solutions should be designed with both functionality and security in mind. By bringing development and cybersecurity together, we help businesses make informed technology decisions from the beginning.",
+            "development": {
+                "title": "Purpose-driven Development",
+                "description": "We build solutions around your business needs, goals, and users, focusing on functionality, usability, and long-term value."
+            },
+            "security": {
+                "title": "Security-conscious Thinking",
+                "description": "We consider security throughout development and technical decisions, helping reduce avoidable risks from the beginning."
+            },
+            "practical": {
+                "title": "Practical Solutions",
+                "description": "We provide clear recommendations and focused improvements designed to address real-world business and technical requirements."
+            }
+        },
+        "cta": {
+            "eyebrow": "LET'S WORK TOGETHER",
+            "heading": "Have a project or security challenge in mind?",
+            "description": "Whether you're looking to build a new website, improve an existing solution, or assess your digital security, let's discuss how PatchRoot can help.",
+            "button": "Get in Touch"
+        }
     },
+
     "webDevelopmentPage": {
         "metaTitle": "Web Development | PatchRoot",
         "metaDescription": "Custom website development, reponsive design, e-commerce, and website maintenace for businesses.",
