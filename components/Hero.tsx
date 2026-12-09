@@ -1,10 +1,16 @@
 "use client";
 
-import { ArrowRight, ShieldCheck } from "lucide-react";
+import { ArrowRight, Bug, ShieldCheck } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { useEffect, useRef } from "react";
+import { activateRadar } from "./radar";
 import Link from "next/link";
 
 export default function Hero() {
+  const radar = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (radar.current) return activateRadar(radar.current);
+  }, []);
   const t = useTranslations("Hero");
 
     return (
@@ -72,19 +78,11 @@ export default function Hero() {
 
           <div className="hidden items-center justify-center lg:flex">
 
-            <div className="relative flex aspect-square h-[460px] w-[460px] min-w-[460px] shrink-0 items-center justify-center">
+            <div ref={radar} aria-hidden="true" className="patchroot-radar relative flex aspect-square h-[460px] w-[460px] min-w-[460px] shrink-0 items-center justify-center">
 
               <div className="radar-sweep absolute inset-0 rounded-full" />
 
-              <div className="radar-point radar-point-1" />
-
-              <div className="radar-point radar-point-2" />
-
-              <div className="radar-point radar-point-3" />
-
-              <div className="radar-point radar-point-4" />
-
-              <div className="radar-point radar-point-5" />
+              <div className="radar-bug"><Bug size={19} /></div>
 
               <div className="absolute inset-0 rounded-full border border-white/10" />
 

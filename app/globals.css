@@ -170,118 +170,42 @@
   }
 }
 
-/* PatchRoot Radar Animation */
-
+/* PatchRoot radar */
+.patchroot-radar {
+  border-radius: 50%;
+  overflow: hidden;
+}
+.patchroot-radar > * { pointer-events: none; }
 .radar-sweep {
+  background: conic-gradient(transparent 0deg 312deg, #e6007e14 330deg, #e6007e59 359deg, #ff3fa0 359.6deg 360deg);
+  mask-image: radial-gradient(circle, transparent 46px, black 49px);
+  animation: patchroot-spin 4s linear infinite;
+}
+@keyframes patchroot-spin { to { transform: rotate(1turn); } }
+
+
+.radar-bug {
   position: absolute;
-  inset: 0;
+  translate: -50% -50%;
   border-radius: 50%;
-  pointer-events: none;
-
-  background: conic-gradient(
-    rgba(230, 0, 126, 0.35) 0deg,
-    rgba(230, 0, 126, 0.18) 35deg,
-    rgba(230, 0, 126, 0.05) 75deg,
-    transparent 90deg,
-    transparent 360deg
-  );
-
-  transform-origin: 50% 50%;
-  animation: patchroot-radar-spin 4s linear infinite;
-  will-change: transform;
+  opacity: 0;
 }
-
-.radar-sweep::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  
-  background: conic-gradient(
-    from 0deg,
-    transparent 0deg 359deg,
-    #E6007E 360deg,
-  );
-
-  filter: drop-shadow(0 0 8px #E6007E);
+.radar-bug {
+  width: 34px; height: 34px;
+  display: grid; place-items: center;
+  background: #35091e;
+  color: #ff94c8;
+  border: 1px solid #ff459d;
+  box-shadow: 0 0 15px #e6007e80;
+  transition: opacity .16s;
+  z-index: 20;
 }
-
-@keyframes patchroot-radar-spin {
-  0% {
-    transform: rotate(0deg);
-  }
-
-  100% {
-    transform: rotate(360deg);
-  }
+.patchroot-radar .radar-bug svg { width: 19px; height: 19px; color: inherit; }
+@media (prefers-reduced-motion: reduce) {
+  .radar-sweep { animation: none; }
+  .radar-bug { transition: none; }
 }
-
-/* Radar Detection Points*/
-
-.radar-point {
-  position: absolute;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #E6007E;
-  opacity: 0.2;
-  box-shadow: 0 0 4px rgba(230, 0, 126, 0.3);
-  z-index: 5;
-
-  animation: radar-point-pulse 4s linear infinite;
-}
-
-/*Individual point positions*/
-
-.radar-point-1 {
-  top: 18%;
-  left: 52%;
-  animation-delay: 0s;
-}
-
-.radar-point-2 {
-  top: 34%;
-  left: 20%;
-  animation-delay: 0.8s;
-}
-
-.radar-point-3 {
-  top: 25%;
-  left: 30%;
-  animation-delay: 1.6s;
-}
-
-.radar-point-4 {
-  top: 35%;
-  left: 17%;
-  animation-delay: 2.4s;
-}
-
-.radar-point-5 {
-  top: 22%;
-  left: 27%;
-  animation-delay: 3.2s;
-}
-
-@keyframes radar-point-pulse {
-  0%, 5% {
-    opacity: 0.2;
-    transform: scale(0.8);
-    box-shadow: 0 0 4px rgba(230, 0, 126, 0.3);
-  }
-
-  12%, 20% {
-    opacity: 1;
-    transform: scale(1.7);
-    box-shadow:
-      0 0 6px #E6007E,
-      0 0 16px rgba(230, 0, 126, 0.8);
-  }
-
-  30%, 100%{
-    opacity: 0.2;
-    transform: scale(0.8);
-    box-shadow: 0 0 4px rgba(230, 0, 126, 0.3);
-  }
-}
-
+.patchroot-echo {position:absolute;translate:-50% -50%;border-radius:50%;background:#ffe5f1;box-shadow:0 0 4px #ff61ae,0 0 10px #fa258d;}
+.radar-bug[data-stage="waiting"]{opacity:.55;width:7px;height:7px;background:#ff92bf;outline:1px solid #ff68a975;outline-offset:3px}
+.radar-bug[data-stage="waiting"] svg{visibility:hidden}
+.radar-bug[data-stage="identified"]{opacity:1}
